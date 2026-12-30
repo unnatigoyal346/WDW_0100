@@ -1,75 +1,86 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>ShopEasy</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Experiment 7-Navigation Men</title>
 <style>
 body {
-background-color: lightgray;
 font-family: Arial;
-margin: 0;
 }
-header {
-background-color: black;
-color: white;
-padding: 15px;
-font-size: 25px;
+/* Main box */
+.container {
+width: 70%;
+height: 130px;
+border: 1px solid black;
+margin: 30px auto;
+padding: 5px;
 }
-.product {
-background-color: white;
-width: 300px;
-margin: 50px auto;
-padding: 15px;
-border: 1px solid gray;
+/* Heading */
+.header {
+display: block;
+background-color: lightgray;
 text-align: center;
+padding: 12px;
 }
-img {
-width: 200px;
-height: 180px;
+.header span {
+display: inline;
+color: red;
 }
-h3 {
-}
-p {
-}
+/* First navigation row */
+.menu a {
+display: inline-block;
+background-color: lightblue;
 color: black;
-color: gray;
-.price {
-font-size: 20px;
-font-weight: bold;
+text-decoration: none;
+padding: 7px;
+margin: 5px 2px;
 }
-.old {
-text-decoration: line-through;
-color: gray;
-font-size: 15px;
+/* Second navigation row */
+.menu2 {
+clear: both;
 }
-button {
-background-color: black;
-color: white;
-width: 100%;
-padding: 10px;
-border: none;
+.menu2 a {
+display: inline-block;
+background-color: lightgreen;
+color: black;
+text-decoration: none;
+padding: 7px;
+margin: 2px;
+/* Float property */
+.menu a, .menu2 a {
+float: left;
+}
+}
+/* Clear property */
+.menu2::after {
+content: "";
+display: block;
+clear: both;
+}
 }
 </style>
 </head>
 <body>
-<header>
-ShopEasy
-</header>
-<div class="product">
-<img
-src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500"
-alt="Cotton T-Shirt">
-<h3>Classic Cotton T-Shirt</h3>
-<p>
-Soft, breathable cotton.
-Regular Fit. Available in multiple colors.
-</p>
-<div class="price">
-₹799
+a:hover {
+background-color: orange;
+<div class="container">
+<div class="header">
+My <span>Website</span> Navigation
 </div>
-<span class="old">₹1499</span>
-<br>
-<button>Add to Cart</button>kkk
+<div class="menu">
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Services</a>
+<a href="#">Contact</a>
 </div>
-<!--"UNNATI GOYAL 2026B15310100"-->
+<div class="menu2">
+<a href="#">Dashboard</a>
+<a href="#">Profile</a>
+<a href="#">Messages</a>
+<a href="#">Logout</a>
+</div>
+</div>
 </body>
 </html>
+<!--"UNNATI GOYAL 2026B15310100"-->
