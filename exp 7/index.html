@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Experiment 7-Navigation Men</title>
+<style>
+body {
+font-family: Arial;
+}
+/* Main box */
+.container {
+width: 70%;
+height: 130px;
+border: 1px solid black;
+margin: 30px auto;
+padding: 5px;
+}
+/* Heading */
+.header {
+display: block;
+background-color: lightgray;
+text-align: center;
+padding: 12px;
+}
+.header span {
+display: inline;
+color: red;
+}
+/* First navigation row */
+.menu a {
+display: inline-block;
+background-color: lightblue;
+color: black;
+text-decoration: none;
+padding: 7px;
+margin: 5px 2px;
+}
+/* Second navigation row */
+.menu2 {
+clear: both;
+}
+.menu2 a {
+display: inline-block;
+background-color: lightgreen;
+color: black;
+text-decoration: none;
+padding: 7px;
+margin: 2px;
+/* Float property */
+.menu a, .menu2 a {
+float: left;
+}
+}
+/* Clear property */
+.menu2::after {
+content: "";
+display: block;
+clear: both;
+}
+}
+</style>
+</head>
+<body>
+a:hover {
+background-color: orange;
+<div class="container">
+<div class="header">
+My <span>Website</span> Navigation
+</div>
+<div class="menu">
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Services</a>
+<a href="#">Contact</a>
+</div>
+<div class="menu2">
+<a href="#">Dashboard</a>
+<a href="#">Profile</a>
+<a href="#">Messages</a>
+<a href="#">Logout</a>
+</div>
+</div>
+</body>
+</html>
+<!--"UNNATI GOYAL 2026B15310100"-->
