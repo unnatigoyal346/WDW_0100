@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Responsive Product Grid</title>
+<style>
+/* Basic styling */
+body {
+font-family: Arial, sans-serif;
+background-color: #f2f2f2;
+margin: 0;
+padding: 20px;
+}
+/* Main heading */
+h2 {
+text-align: center;
+}
+/* Product grid */
+.product-container {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 15px;
+padding: 20px;
+}
+/* Product cards */
+.product {
+background-color: white;
+border: 1px solid #ddd;
+padding: 20px;
+text-align: center;
+border-radius: 5px;
+}
+}
+.product h3 {
+color: #333;
+.price {
+color: green;
+font-weight: bold;
+}
+/* Tablet view */
+@media screen and (max-width: 1024px) {
+.product-container {
+grid-template-columns: repeat(2, 1fr);
+}
+}
+/* Mobile view */
+@media screen and (max-width: 600px) {
+.product-container {
+grid-template-columns: 1fr;
+}
+}
+</style>
+</head>
+<body>
+<h2>Responsive Product Grid</h2>
+<div class="product-container">
+<div class="product">
+<h3>Product 1</h3>
+<p>High quality basic cotton t-shirt.</p>
+<p class="price">₹499</p>
+</div>
+<div class="product">
+<h3>Product 2</h3>
+<p>Durable and stylish denim jeans.</p>
+<p class="price">₹799</p>
+</div>
+<div class="product">
+<h3>Product 3</h3>
+<p>Lightweight and comfortable shoes.</p>
+<p class="price">₹1,299</p>
+</div>
+<div class="product">
+<h3>Product 4</h3>
+<p>Trendy design with premium quality.</p>
+<p class="price">₹999</p>
+</div>
+</div>
+</body>
+</html>
+<!--"UNNATI GOYAL 2026B15310100"-->
